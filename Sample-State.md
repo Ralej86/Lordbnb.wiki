@@ -46,7 +46,6 @@ my sample state
     currentUser: {
       id: 
       name:
-      email:
       img_url:
     }
   }
