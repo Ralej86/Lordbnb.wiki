@@ -12,6 +12,10 @@ my database schema
 | created_at      | datetime      | not null      |
 | updated_at      | datetime      | not null      |
 
+* has many listings
+* has many reviews
+* has many bookings
+
 ## Listings
 
 | Column        | Data Type     | Details       |  
@@ -28,6 +32,10 @@ my database schema
 | created_at    | datetime      | not null      |
 | updated_at    | datetime      | not null      |
 
+* belongs to user
+* has many reviews
+* has many bookings
+
 ## Reviews
 
 | Column        | Data Type     | Details       |  
@@ -39,6 +47,9 @@ my database schema
 | listing_id    | integer       | not null, foreign key, indexed |
 | created_at    | datetime      | not null      |
 | updated_at    | datetime      | not null      |
+
+* belongs to user
+* belongs to listing
 
 ## Bookings
 
@@ -53,3 +64,6 @@ my database schema
 | listing_id    | integer       | not null, indexed, foreign_key |
 | created_at    | datetime      | not null      |
 | updated_at    | datetime      | not null      |
+
+* belongs to user
+* belongs to listing
