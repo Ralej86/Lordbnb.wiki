@@ -1,11 +1,11 @@
 # Lordbnb routes
 
 ### Frontend routes
-* /login
-* /signup
-* /users/:userId - user profile
-* /location - specific listing
-* /main - homepage/all of the listings
+* `/login`
+* `/signup`
+* `/users/:id` - user profile
+* `/location` - specific listing
+* `/` - homepage/all of the listings
 
 # API Endpoints
 ## Users
