@@ -1,4 +1,4 @@
-Lordbnb's MVPs
+Lordbnb a clone of Airbnb with a Lord of the Rings theme, it features an interactive map of Middle Earth and different locations seen in the movies.
 
 1. **User Auth: account creation, login, guest/demo login, logout functionality**
 2. **Host on Heroku: be able to host on Heroku**
