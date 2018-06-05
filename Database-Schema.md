@@ -27,14 +27,16 @@ my database schema
 | rooms         | integer       | not null      |
 | beds          | integer       | not null      |
 | bathroom      | integer       | not null      |
+| latitude   | float          | not null      |
+| longitude   | float          | not null      |
 | img_url       | text          |       |
 | user_id       | integer       | not null, foreign key, indexed |
 | created_at    | datetime      | not null      |
 | updated_at    | datetime      | not null      |
 
 * belongs to user (through user_id)
-* has many reviews (through )
-* has many bookings
+* has many reviews (through location_id)
+* has many bookings (through location_id)
 
 ## Reviews
 
@@ -48,8 +50,8 @@ my database schema
 | created_at    | datetime      | not null      |
 | updated_at    | datetime      | not null      |
 
-* belongs to user
-* belongs to location
+* belongs to user (through author_id)
+* belongs to location (through location_id)
 
 ## Bookings
 
@@ -65,5 +67,5 @@ my database schema
 | created_at    | datetime      | not null      |
 | updated_at    | datetime      | not null      |
 
-* belongs to user
-* belongs to location
+* belongs to user (through user_id)
+* belongs to location (through location_id)
