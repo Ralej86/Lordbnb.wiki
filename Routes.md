@@ -14,25 +14,26 @@
 | Method          | Path          | Description |
 | --------------- | ------------- |-------------|
 | GET             | /api/users    | access a user profile |
-| POST            | /api/users    | create a user |
+| POST            | /api/users    | sign up user |
 
 
 ## Locations
 | Method          | Path          | Description |
 | --------------- | ------------- | ------------|
-| GET             | /api/listings/|    |
-| GET  | /api/listings/:listingId |    |
-| post           | /api/listings  |    |
-| patch | /api/listings ??? |
+| GET             | /api/locations/|  All locations  |
+| GET  | /api/locations/:locationId | View specific location  |
+| POST           | /api/locations  | create listing |
+| PATCH            | /api/locations/:locationId | update listing |
 
 ## Reviews
-| Method          | Path          |
-| --------------- | ------------- |
-| post                |  /api/reviews             |
-| delete | /api/reviews |
+| Method          | Path          | Description |
+| --------------- | ------------- |-------------|
+| POST            |  /api/reviews |   create review  |
+| DELETE          | /api/reviews  |   delete review   |
 
 ## Bookings
-| Method          | Path          |
-| --------------- | ------------- |
-|  post               |    /api/bookings           |
-| delete | /api/bookings |
+| Method          | Path          | Description  |
+| --------------- | ------------- |--------------|
+|  POST           | /api/bookings |  create booking |
+| PATCH          | /api/bookings | edit booking |
+| DELETE          | /api/bookings | cancel booking |
