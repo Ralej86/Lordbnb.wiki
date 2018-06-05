@@ -20,7 +20,10 @@ my database schema
 | id            | integer       | not null, primary key |
 | name          | string        | not null, unique, indexed |
 | description   | text          | not null      |
-| img_url       | string        | not null      |
+| guests        | integer       | not null      |
+| rooms         | integer       | not null      |
+| beds          | integer       | not null      |
+| bathroom      | integer       | not null      |
 | user_id       | integer       | not null, foreign key, indexed |
 | created_at    | datetime      | not null      |
 | updated_at    | datetime      | not null      |
@@ -31,6 +34,7 @@ my database schema
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key |
 | body        | text          | not null      |
+| rating        | integer       | not null      |
 | author_id     | integer       | not null, foreign key, indexed |
 | listing_id    | integer       | not null, foreign key, indexed |
 | created_at    | datetime      | not null      |
@@ -46,15 +50,6 @@ my database schema
 | check_out     | date          | not null      |
 | guests        | integer       | not null      |
 | user_id       | integer       | not null, indexed, foreign_key |
-| listing_id    | integer       | not null, indexed, foreign_key |
-| created_at    | datetime      | not null      |
-| updated_at    | datetime      | not null      |
-
-## Location
-
-| Column        | Data Type     | Details       |  
-| ------------- | ------------- | ------------- |
-| id            | integer       | not null, primary key |
 | listing_id    | integer       | not null, indexed, foreign_key |
 | created_at    | datetime      | not null      |
 | updated_at    | datetime      | not null      |
