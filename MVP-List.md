@@ -21,5 +21,7 @@ Lordbnb a clone of Airbnb with a Lord of the Rings theme, it features an interac
   * Users can leave reviews/comments on each location with a rating
   * Can only leave a message if the user is viewing the location's show page
   * Review will be listed with author's information and link to their profile page
+
+
 * **Bonus** Messaging
 * **Bonus** User/host profile
