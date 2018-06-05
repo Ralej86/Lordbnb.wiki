@@ -9,13 +9,14 @@ Lordbnb's MVPs
   * have enough seed data to provide multiple locations across Middle Earth to make the app feel interactive
 5. **Bookings (CRUD)**
   * Create bookings via location page
-  * View bookings & update bookings for each user
-  * Users can update their bookings, such as change check-in/check-out date or change number of guests
+  * Users can view their bookings from their profile page.
   * Users can only update or delete their own bookings
+  * Users can update their bookings, such as change check-in/check-out date or change number of guests
 6. **Location search (by location & availability) & google maps on search**
   * ability to search for each location via googleMaps text search
   * can interact with map and select a location with varying zoom of the map
   * selecting location will allow the user to access location page
+  * smooth navigation of map, no bugs
 7. **Reviews**
   * Users can leave reviews/comments on each location with a rating
   * Can only leave a message if the user is viewing the location's show page
