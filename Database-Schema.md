@@ -12,11 +12,11 @@ my database schema
 | created_at      | datetime      | not null      |
 | updated_at      | datetime      | not null      |
 
-* has many listings
-* has many reviews
-* has many bookings
+* has many locations (through user_id)
+* has many reviews (through author_id)
+* has many bookings (through user_id)
 
-## Listings
+## Locations
 
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
@@ -32,8 +32,8 @@ my database schema
 | created_at    | datetime      | not null      |
 | updated_at    | datetime      | not null      |
 
-* belongs to user
-* has many reviews
+* belongs to user (through user_id)
+* has many reviews (through )
 * has many bookings
 
 ## Reviews
@@ -44,12 +44,12 @@ my database schema
 | body        | text          | not null      |
 | rating        | integer       | not null      |
 | author_id     | integer       | not null, foreign key, indexed |
-| listing_id    | integer       | not null, foreign key, indexed |
+| location_id    | integer       | not null, foreign key, indexed |
 | created_at    | datetime      | not null      |
 | updated_at    | datetime      | not null      |
 
 * belongs to user
-* belongs to listing
+* belongs to location
 
 ## Bookings
 
@@ -61,9 +61,9 @@ my database schema
 | check_out     | date          | not null      |
 | guests        | integer       | not null      |
 | user_id       | integer       | not null, indexed, foreign_key |
-| listing_id    | integer       | not null, indexed, foreign_key |
+| location_id    | integer       | not null, indexed, foreign_key |
 | created_at    | datetime      | not null      |
 | updated_at    | datetime      | not null      |
 
 * belongs to user
-* belongs to listing
+* belongs to location
