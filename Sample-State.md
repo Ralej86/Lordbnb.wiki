@@ -22,16 +22,25 @@ my sample state
         imageUrl: '/'
       }
     },
-    listings: {  
-      id:  
-      name: 
-      description: 
-      imageUrl:  
-      userId:    
+    locations: { 
+      1: {  
+        id: 1
+        name: 'Mount Doom'
+        description: 'Large fiery volcano, great forging material'
+        price: 200
+        guests: 20
+        rooms: 
+        beds: 
+        bathroom:
+        latitude: 
+        longitude: 
+        imageUrl:  
+        userId: 8   
+      }
     },
     reviews: {  
       id:  
-      comment:  
+      body:  
       userId:  
       locationId:  
     },
