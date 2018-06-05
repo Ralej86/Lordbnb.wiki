@@ -29,29 +29,29 @@ my sample state
         description: 'Large fiery volcano, great forging material'
         price: 200
         guests: 20
-        rooms: 
-        beds: 
-        bathroom:
-        latitude: 
-        longitude: 
-        imageUrl:  
+        rooms: 1
+        beds: 1
+        bathroom: 1
+        latitude: 552.0
+        longitude: 358.5
+        imageUrl: '/' 
         userId: 8   
       }
     },
     reviews: {  
-      id:  
-      body:  
-      userId:  
-      locationId:  
+      id:  1
+      body: 'This place is pure evil' 
+      userId: 1
+      locationId: 1 
     },
     bookings: {  
-      id:  
-      cost:  
-      checkIn:  
-      checkOut:  
-      guests:  
-      userId: 
-      locationId:   
+      id: 1 
+      cost: 400 
+      checkIn: '04/20/18' 
+      checkOut: '04/21/18' 
+      guests: 3 
+      userId: 4
+      locationId: 1  
     },
   },
   errors: {
