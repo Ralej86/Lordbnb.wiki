@@ -30,7 +30,7 @@ my database schema
 | Column        | Data Type     | Details       |  
 | ------------- | ------------- | ------------- |
 | id            | integer       | not null, primary key |
-| review        | text          | not null      |
+| body        | text          | not null      |
 | author_id     | integer       | not null, foreign key, indexed |
 | listing_id    | integer       | not null, foreign key, indexed |
 | created_at    | datetime      | not null      |
