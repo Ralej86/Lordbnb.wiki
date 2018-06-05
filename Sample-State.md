@@ -2,51 +2,59 @@ my sample state
 ```javascript
 {  
   entities: {  
-    users: {  
-      id:  
-      name:  
-      email:  
-      img_url:  
-    }
+    users: {
+      1: {
+        id: 1
+        name: 'Aragorn'
+        email: 'aragorn@sample.com'
+        imageUrl: '/'
+      },
+      3: {
+        id: 3
+        name: 'Legolas'
+        email: 'legolas@sample.com'
+        imageUrl: '/'
+      },
+      8: {
+        id: 8
+        name: 'Sauron'
+        email: 'sauron@sample.com'
+        imageUrl: '/'
+      }
+    },
     listings: {  
       id:  
       name: 
       description: 
-      img_url:  
-      user_id:    
-    }
+      imageUrl:  
+      userId:    
+    },
     reviews: {  
       id:  
       comment:  
-      user_id:  
-      listing_id:  
-    }
+      userId:  
+      locationId:  
+    },
     bookings: {  
       id:  
       cost:  
-      check_in:  
-      check_out:  
+      checkIn:  
+      checkOut:  
       guests:  
-      user_id: 
-      listing_id:   
-    }
-    location: {  
-      id:  
-      ???:  
-      listing_id:  
-    }
-  },
-  ui: {
-    ???: 
+      userId: 
+      locationId:   
+    },
   },
   errors: {
-    ???: 
+    login: ['Incorrect username/password combination'],
+    signup: ['Invalid username/password'],
+    bookingForm: ['Invalid booking dates', 'select number of guests']
   },
   session: {
     currentUser: {
-      id: 
-      name:
-      img_url:
+      id: 1
+      name: 'Aragorn'
+      img_url: '/'
     }
   }
 }
