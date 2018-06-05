@@ -1,8 +1,24 @@
 Lordbnb's MVPs
 
-* Spots
-* Bookings 
-* Spot search (by location & availability) & google maps on search
-* Reviews
+1. **User Auth: account creation, login, guest/demo login, logout functionality**
+2. **Host on Heroku: be able to host on Heroku**
+3. **Production ReadMe**
+4. **Locations**
+  * All locations are able to be viewed in a on a single, scrollable page that link to the each location's page
+  * User can access all locations via main Spots page by clicking on image of location
+  * have enough seed data to provide multiple locations across Middle Earth to make the app feel interactive
+5. **Bookings (CRUD)**
+  * Create bookings via location page
+  * View bookings & update bookings for each user
+  * Users can update their bookings, such as change check-in/check-out date or change number of guests
+  * Users can only update or delete their own bookings
+6. **Location search (by location & availability) & google maps on search**
+  * ability to search for each location via googleMaps text search
+  * can interact with map and select a location with varying zoom of the map
+  * selecting location will allow the user to access location page
+7. **Reviews**
+  * Users can leave reviews/comments on each location with a rating
+  * Can only leave a message if the user is viewing the location's show page
+  * Review will be listed with author's information and link to their profile page
 * **Bonus** Messaging
 * **Bonus** User/host profile
