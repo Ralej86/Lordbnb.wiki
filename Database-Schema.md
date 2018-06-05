@@ -7,7 +7,8 @@ my database schema
 | id              | integer       | not null,primary key|
 | password_digest | string        | not null      |
 | session_token   | string        | not null, indexed, unique |
-| username            | string        | not null, indexed, unique |
+| name            | string        | not null, indexed |
+| email           | string        | not null, indexed, unique |
 | img_url         | string        |               |
 | created_at      | datetime      | not null      |
 | updated_at      | datetime      | not null      |
@@ -23,6 +24,7 @@ my database schema
 | id            | integer       | not null, primary key |
 | name          | string        | not null, unique, indexed |
 | description   | text          | not null      |
+| price         | integer          | not null      |
 | guests        | integer       | not null      |
 | rooms         | integer       | not null      |
 | beds          | integer       | not null      |
