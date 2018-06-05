@@ -4,23 +4,25 @@
 * `/login`
 * `/signup`
 * `/users/:id` - user profile
-* `/location` - specific listing
-* `/` - homepage/all of the listings
+* `/locations` - homepage/all of the locations
+* `/locations/:locationId` - specific location
+* `/users/:userId/bookings` - all of the user's upcoming trips
+
 
 # API Endpoints
 ## Users
-| Method          | Path          |
-| --------------- | ------------- |
-| GET             | /api/users    |
-| POST            | /api/users    |
+| Method          | Path          | Description |
+| --------------- | ------------- |-------------|
+| GET             | /api/users    | access a user profile |
+| POST            | /api/users    | create a user |
 
 
-## Listing
-| Method          | Path          |
-| --------------- | ------------- |
-| GET             | /api/listings/|
-| GET | /api/listings/:listing:id |
-| post | /api/listings ???  |
+## Locations
+| Method          | Path          | Description |
+| --------------- | ------------- | ------------|
+| GET             | /api/listings/|    |
+| GET  | /api/listings/:listingId |    |
+| post           | /api/listings  |    |
 | patch | /api/listings ??? |
 
 ## Reviews
