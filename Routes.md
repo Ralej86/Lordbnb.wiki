@@ -28,12 +28,14 @@
 ## Reviews
 | Method          | Path          | Description |
 | --------------- | ------------- |-------------|
-| POST            |  /api/reviews |   create review  |
-| DELETE          | /api/reviews  |   delete review   |
+| GET             | /api/locations/:locationId/reviews |   create review  |
+| POST            | /api/locations/:locationId/reviews |   create review  |
+| DELETE          | /api/locations/:locationId/reviews/review:id  |   delete review   |
 
 ## Bookings
 | Method          | Path          | Description  |
 | --------------- | ------------- |--------------|
+|  GET           | /api/bookings |  view booking |
 |  POST           | /api/bookings |  create booking |
 | PATCH          | /api/bookings | edit booking |
 | DELETE          | /api/bookings | cancel booking |
