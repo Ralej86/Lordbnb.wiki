@@ -23,21 +23,25 @@
 ## Locations
 * LocationIndexContainer
   * LocationIndex
+    * LocationIndexItem
 
 ![Locations](https://github.com/Ralej86/Lordbnb/blob/master/app/assets/images/Locations%20(1).png?raw=true)
 
 ## Interactive Map
-* Interactive?LocationIndexContainer
-  * LocationIndex
+* MapContainer
+  * Map
 
 ![Map](https://github.com/Ralej86/Lordbnb/blob/master/app/assets/images/Interactive_map.png?raw=true)
 
 ## Location
 * LocationShowContainer
   * LocationShow
+    * LocationShowItem
 * BookingFormContainer
   * BookingForm
 * ReviewFormContainer
+  * ReviewIndex
+    * ReviewIndexItem
   * ReviewForm
 
 ![Location](https://github.com/Ralej86/Lordbnb/blob/master/app/assets/images/Location.png?raw=true)
@@ -51,5 +55,6 @@
 ## Trips
 * UserTripsIndexContainer
   * UserTripsIndex
+    * userTripsIndexItem
 
 ![Trips](https://github.com/Ralej86/Lordbnb/blob/master/app/assets/images/trips.png?raw=true)
