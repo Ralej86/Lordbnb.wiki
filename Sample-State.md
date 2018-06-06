@@ -63,7 +63,7 @@ my sample state
     currentUser: {
       id: 1
       name: 'Aragorn'
-      img_url: '/'
+      imgUrl: '/'
     }
   }
 }
