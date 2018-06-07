@@ -59,6 +59,9 @@ my sample state
     signup: ['Invalid username/password'],
     bookingForm: ['Invalid booking dates', 'select number of guests']
   },
+  ui: {
+    modal: null
+  },
   session: {
     currentUser: {
       id: 1
