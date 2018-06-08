@@ -1,5 +1,5 @@
 Welcome to the Lordbnb wiki!
-[Live Site](sdljbgsdjkgbsdjkg)
+[Live Site](https://lordbnb.herokuapp.com/#/)
 Lordbnb proposal
 
 * [MVP List](https://github.com/Ralej86/Lordbnb/wiki/MVP-List)
