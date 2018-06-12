@@ -9,8 +9,6 @@ Lordbnb a clone of Airbnb with a Lord of the Rings theme, it features an interac
   * have enough seed data to provide multiple locations across Middle Earth to make the app feel interactive
 5. **Bookings (CRUD)** (2 days 6/12/18)
   * Create bookings via location page
-  * Users can view their bookings from their profile page.
-  * Users can only update or delete their own bookings
   * Users can update their bookings, such as change check-in/check-out date or change number of guests
 6. **Location search (by location & availability) & google maps on search** (1 days 6/13/18)
   * ability to search for each location via googleMaps text search
