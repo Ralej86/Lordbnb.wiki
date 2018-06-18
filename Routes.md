@@ -1,8 +1,6 @@
 # Lordbnb routes
 
 ### Frontend routes
-* `/login`
-* `/signup`
 * `/users/:id` - user profile
 * `/locations` - homepage/all of the locations
 * `/locations/:locationId` - specific location
