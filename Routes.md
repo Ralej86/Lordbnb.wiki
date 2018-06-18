@@ -1,10 +1,9 @@
 # Lordbnb routes
 
 ### Frontend routes
-* `/users/:id` - user profile
 * `/locations` - homepage/all of the locations
+* `/locations/map` - dynamic map index
 * `/locations/:locationId` - specific location
-* `/users/:userId/bookings` - all of the user's upcoming trips
 
 
 # API Endpoints
